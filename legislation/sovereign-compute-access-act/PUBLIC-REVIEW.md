@@ -24,7 +24,7 @@ record remain available in the repository history.
 These Foundation-authored prompts cover access, agent permissions, token charges,
 usage limits, budgets, billing disputes, and privacy-incident reporting. They are
 invitations to review the People’s Draft, not independent public responses or
-adopted additions to Official Draft v1. Pick one question and share an experience,
+adopted additions to Official Draft v2. Pick one question and share an experience,
 concern, or suggested improvement without posting private information.
 
 ## What is open for review
@@ -50,12 +50,12 @@ evidence, affected communities, and proposed resolution when possible.
 - Use the [live review observatory](https://titlechain-foundation.github.io/icsn-standards/sovereign-compute-review/)
   to follow source-linked comments, initial human-reviewed takeaways, open
   evidence questions, and current participation counts.
-- Use the [Draft v1 public-review Discussion](https://github.com/orgs/TitleChain-Foundation/discussions/38)
+- Use the [Sovereign Compute public-review Discussion](https://github.com/orgs/TitleChain-Foundation/discussions/38)
   for comments, questions, legislative-office engagement, and topics spanning
   multiple sections.
 - For exact text changes, follow the repository's
   [contribution process](../../CONTRIBUTING.md) and open a focused pull request
-  against the published Draft v1 files. The original publication and review
+  against the published Draft v2 files. The original Draft v1 publication and review
   history is preserved in [pull request 70](https://github.com/TitleChain-Foundation/icsn-standards/pull/70).
 - Email [support@titlechainfoundation.org](mailto:support@titlechainfoundation.org)
   when a public thread is not appropriate. Do not send classified, privileged,
@@ -85,11 +85,14 @@ approval.
 
 ## Draft materials
 
-- [Draft v1 landing page](README.md)
+- [Draft v2 landing page](README.md)
 - [Official model-act text](OFFICIAL-TEXT.md)
 - [Legislative transmittal sheet](COVER-SHEET.md)
 - [Founder and repository addendum](ADDENDUM.md)
 - [M5 AI Governor Commons companion](M5-AI-GOVERNOR-COMMONS-COMPANION.md)
+- [Proposed Supplemental Title — Individual Compute Access and Interoperable Execution](PROPOSED-SUPPLEMENTAL-TITLE-INDIVIDUAL-COMPUTE-ACCESS.md)
+- [Annex A — Eligibility, Scientific Assessment and International Interoperability](ANNEX-A-ELIGIBILITY-AND-INTEROPERABILITY.md)
+- [Sovereign Human Rights and House Democratic AI Bill of Rights gap analysis](SOVEREIGN-HUMAN-RIGHTS-AND-AI-BILL-OF-RIGHTS-GAP-ANALYSIS.md)
 - Appendix A - Open-Weight Compute Reference:
   [rendered visual](https://titlechain-foundation.github.io/icsn-standards/sovereign-compute-review/visuals/open-weight-compute-reference.html) |
   [full-resolution PNG](appendices/OPEN-WEIGHT-COMPUTE-REFERENCE.png)
