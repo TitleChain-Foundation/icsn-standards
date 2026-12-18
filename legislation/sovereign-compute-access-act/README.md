@@ -47,6 +47,9 @@ review.
 - [Legislative transmittal sheet](COVER-SHEET.md)
 - [Founder and repository addendum](ADDENDUM.md)
 - [M5 AI Governor Commons companion](M5-AI-GOVERNOR-COMMONS-COMPANION.md)
+- [Proposed Supplemental Title — Individual Compute Access and Interoperable Execution](PROPOSED-SUPPLEMENTAL-TITLE-INDIVIDUAL-COMPUTE-ACCESS.md)
+- [Annex A — Eligibility, Scientific Assessment and International Interoperability](ANNEX-A-ELIGIBILITY-AND-INTEROPERABILITY.md)
+- [Sovereign Human Rights and House Democratic AI Bill of Rights gap analysis](SOVEREIGN-HUMAN-RIGHTS-AND-AI-BILL-OF-RIGHTS-GAP-ANALYSIS.md)
 - Appendix A - Open-Weight Compute Reference:
 	[rendered visual](https://titlechain-foundation.github.io/icsn-standards/sovereign-compute-review/visuals/open-weight-compute-reference.html) |
 	[full-resolution PNG](appendices/OPEN-WEIGHT-COMPUTE-REFERENCE.png)
